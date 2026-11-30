@@ -2,7 +2,7 @@
 
 Traps in geodata formats that we ran into, each one reproduced on a small synthetic file. Every note gives the numbers, a short script that shows the effect, the output of that script as it was printed, and what to do about it.
 
-Written by the Swage team (https://tryswage.com). We convert between GIS and CAD formats and these are the places where data changed or got lost while the conversion went on.
+Written by the team behind [Swage](https://tryswage.com), an online converter for CAD and GIS files. We convert between GIS and CAD formats and these are the places where data changed or got lost while the conversion went on.
 
 ## What was checked, and on what
 
@@ -103,3 +103,7 @@ The text of the notes is under CC BY 4.0. The code snippets are under the MIT li
 ## A note is wrong or out of date
 
 Open a GitHub issue on this repository (see [CONTRIBUTING.md](CONTRIBUTING.md) for what to include). Say which note, which GDAL version you ran, and paste the output you got.
+
+## Checking your own file
+
+Most of these traps show up only when you compare the result with the source. [Swage](https://tryswage.com) does that for every conversion: before writing it says what the target format will not keep, and after writing it reads the file back and compares it feature by feature. You can try it on your own file without an account.
