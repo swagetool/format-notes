@@ -73,6 +73,7 @@ Each note ends with a Sources section. A link is there only where the page says 
 45. [DXF objects on a layout sheet come in the same layer as the model](dxf/paper-space-objects-in-the-same-layer.md)
 46. [GDAL does not open a MapInfo table whose header says Type NativeX](mapinfo/native-x-not-recognized.md)
 47. [A geometry kind the format does not know is kept, changed, lost or refused, depending on the format](general/geometry-kind-the-format-does-not-know.md)
+48. [ESRI JSON with true curves reads as features without geometry](esrijson/curves-dropped.md)
 
 ## What each format loses or changes
 
