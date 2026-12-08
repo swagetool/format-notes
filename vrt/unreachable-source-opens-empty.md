@@ -56,4 +56,4 @@ After opening a VRT, compare the feature count with what you expect, and treat a
 ## Sources
 
 - No link. The [GDAL VRT driver page](https://gdal.org/en/stable/drivers/vector/vrt.html) does not say when the source is opened or what happens when it cannot be. The snippet shows the behaviour on 3.10.3.
-- We did not find a GDAL issue about this.
+- [GDAL issue #14826](https://github.com/OSGeo/gdal/issues/14826), closed in 2026: the same VRT over an unreachable WFS, reported for the exit code of ogr2ogr (0 instead of 1). The empty layer itself is not discussed there.

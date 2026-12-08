@@ -48,4 +48,4 @@ Reproject to EPSG:4326 before writing KML and check the range of the result.
 ## Sources
 
 - [GDAL KML driver page](https://gdal.org/en/stable/drivers/vector/kml.html): "KML by specification uses only a single projection, EPSG:4326. All OGR KML output will be presented in EPSG:4326. As such OGR will create layers in the correct coordinate system and transform any geometries." With no CRS on the layer there is nothing to transform from, which is the case in this note.
-- We did not find a GDAL issue about this.
+- Close but not the same: [GDAL issue #14134](https://github.com/OSGeo/gdal/issues/14134), closed in 2026, about the KML writer only warning on a longitude out of range. We did not find an issue about coordinates of a layer without a CRS.

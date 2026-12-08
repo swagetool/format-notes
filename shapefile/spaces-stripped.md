@@ -49,4 +49,4 @@ When you check a round trip, compare the values with `strip()` on both sides for
 ## Sources
 
 - No link. The [GDAL Shapefile driver page](https://gdal.org/en/stable/drivers/vector/shapefile.html) does not mention this. The explanation in the note (fixed width padding) is our reading of the result.
-- We did not find a GDAL issue about this.
+- [GDAL issue #3229](https://github.com/OSGeo/gdal/issues/3229), open since 2020: a value that starts with a space is loaded without it. A comment there points to the trim in `dbfopen.c`.

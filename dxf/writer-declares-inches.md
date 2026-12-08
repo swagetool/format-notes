@@ -48,4 +48,4 @@ On GDAL 3.10 or older, rewrite the `$INSUNITS` value in the file after writing (
 ## Sources
 
 - [GDAL DXF driver page](https://gdal.org/en/stable/drivers/vector/dxf.html): the `INSUNITS` and `MEASUREMENT` creation options (GDAL 3.11 and later), the `AUTO` rule, and the sentence that the header template value is `INCHES`.
-- We did not find a GDAL issue about this.
+- [GDAL issue #11423](https://github.com/OSGeo/gdal/issues/11423), closed in 2024 by PR #11424: the request to set units in the header, which became the `INSUNITS` option above. Before 3.11 the header always says inches.
