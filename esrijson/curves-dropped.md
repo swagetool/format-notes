@@ -64,4 +64,4 @@ Count features with and without geometry after reading, and compare with the num
 
 - [GDAL ESRIJSON driver page](https://gdal.org/en/stable/drivers/vector/esrijson.html) does not mention curves.
 - [ArcGIS REST API, geometry objects](https://developers.arcgis.com/rest/services-reference/enterprise/geometry-objects/) describes `curvePaths`, `curveRings` and the `c`, `a`, `b` segments.
-- We did not find a GDAL issue about this.
+- [GDAL issue #9418](https://github.com/OSGeo/gdal/issues/9418), open since March 2024, about `CreateGeometryFromEsriJson`. The driver reads files the same way. A 2017 gdal-dev thread, "Esri JSON Curves", already said it was not supported.
